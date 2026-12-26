@@ -44,8 +44,8 @@ Today `App.tsx`, `main.tsx`, `Home.tsx`, `Quran.tsx`, `Duas.tsx`, `Layout.tsx`, 
 ## Run it (after restoring the layout)
 
 ```bash
-git clone https://github.com/MazenMohamed20/hania12.git
-cd hania12
+git clone https://github.com/MazenMohamed20/al-qalb.git
+cd al-qalb
 npm install
 npm run dev
 ```
